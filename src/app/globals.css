@@ -1,26 +1,76 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fbf6f2;
+  --foreground: #2c211d;
+  --color-ivory: #fbf6f2;
+  --color-blush: #f3dfe0;
+  --color-blush-soft: #f8ebe9;
+  --color-accent: #b5646c;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-ivory: var(--color-ivory);
+  --color-blush: var(--color-blush);
+  --color-blush-soft: var(--color-blush-soft);
+  --color-accent: var(--color-accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif: var(--font-serif);
+  --font-cormorant: var(--font-cormorant);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+* {
+  scrollbar-width: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+.btb-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  text-decoration: none;
+  font-family: var(--font-cormorant), serif;
+  line-height: 1;
+}
+.btb-line {
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: 0.44em;
+  color: #241f1b;
+  padding-left: 0.44em;
+}
+.btb-b {
+  color: #a8894f;
+  font-weight: 600;
+}
+.btb-mid {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  justify-content: center;
+}
+.btb-rule {
+  flex: 1;
+  max-width: 46px;
+  height: 1px;
+  background: #d8cdb8;
+}
+.btb-to {
+  font-style: italic;
+  font-weight: 500;
+  font-size: 19px;
+  color: #a8894f;
 }

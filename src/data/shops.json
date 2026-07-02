@@ -1,0 +1,50 @@
+[
+  {
+    "id": "s01",
+    "name": "라뮤에뜨 브라이덜",
+    "address": "서울 마포구 합정동 366-12",
+    "distanceKm": 1.2,
+    "priceRange": { "min": 630000, "max": 1200000 },
+    "dressIds": ["d01", "d03", "d06", "d09", "d12"]
+  },
+  {
+    "id": "s02",
+    "name": "지안 브라이덜",
+    "address": "서울 강남구 신사동 640-3",
+    "distanceKm": 8.5,
+    "priceRange": { "min": 720000, "max": 880000 },
+    "dressIds": ["d02", "d04", "d08", "d11"]
+  },
+  {
+    "id": "s03",
+    "name": "소피아드레스",
+    "address": "서울 마포구 서교동 395-6",
+    "distanceKm": 2.1,
+    "priceRange": { "min": 560000, "max": 990000 },
+    "dressIds": ["d01", "d04", "d07", "d11"]
+  },
+  {
+    "id": "s04",
+    "name": "벨라비스타 브라이덜",
+    "address": "서울 서대문구 대현동 45-1",
+    "distanceKm": 4.3,
+    "priceRange": { "min": 630000, "max": 1050000 },
+    "dressIds": ["d02", "d05", "d09", "d12"]
+  },
+  {
+    "id": "s05",
+    "name": "아뜰리에 마레",
+    "address": "서울 강남구 청담동 88-2",
+    "distanceKm": 9.8,
+    "priceRange": { "min": 560000, "max": 1450000 },
+    "dressIds": ["d03", "d07", "d10"]
+  },
+  {
+    "id": "s06",
+    "name": "로즈뷰 웨딩",
+    "address": "서울 마포구 연남동 227-9",
+    "distanceKm": 1.8,
+    "priceRange": { "min": 690000, "max": 1450000 },
+    "dressIds": ["d05", "d06", "d08", "d10"]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  { "id": "d01", "name": "클래식 벨라인 - 스노우", "style": "벨라인", "image": "/images/dresses/d01-classic-belline-snow.png", "price": 990000, "shopIds": ["s01", "s03"] },
+  { "id": "d02", "name": "벨라인 - 로맨틱 레이스", "style": "벨라인", "image": "/images/dresses/d02-classic-belline-snow.png", "price": 750000, "shopIds": ["s02", "s04"] },
+  { "id": "d03", "name": "벨라인 - 실크 라인", "style": "벨라인", "image": "/images/dresses/d03-classic-belline-snow.png", "price": 1200000, "shopIds": ["s01", "s05"] },
+  { "id": "d04", "name": "머메이드 - 글램 시퀸", "style": "머메이드", "image": "/images/dresses/d04-classic-belline-snow.png", "price": 880000, "shopIds": ["s02", "s03"] },
+  { "id": "d05", "name": "머메이드 - 시크 라인", "style": "머메이드", "image": "/images/dresses/d05-classic-belline-snow.png", "price": 1050000, "shopIds": ["s04", "s06"] },
+  { "id": "d06", "name": "머메이드 - 미니멀 새틴", "style": "머메이드", "image": "/images/dresses/d06-classic-belline-snow.png", "price": 690000, "shopIds": ["s01", "s06"] },
+  { "id": "d07", "name": "A라인 - 심플 오간자", "style": "A라인", "image": "/images/dresses/d07-classic-belline-snow.png", "price": 560000, "shopIds": ["s03", "s05"] },
+  { "id": "d08", "name": "A라인 - 플로럴 레이스", "style": "A라인", "image": "/images/dresses/d08-classic-belline-snow.png", "price": 720000, "shopIds": ["s02", "s06"] },
+  { "id": "d09", "name": "A라인 - 모던 튤", "style": "A라인", "image": "/images/dresses/d09-classic-belline-snow.png", "price": 950000, "shopIds": ["s01", "s04"] },
+  { "id": "d10", "name": "프린세스 - 볼가운 드림", "style": "프린세스", "image": "/images/dresses/d10-classic-belline-snow.png", "price": 1450000, "shopIds": ["s05", "s06"] },
+  { "id": "d11", "name": "프린세스 - 클래식 볼가운", "style": "프린세스", "image": "/images/dresses/d11-classic-belline-snow.png", "price": 820000, "shopIds": ["s02", "s03"] },
+  { "id": "d12", "name": "프린세스 - 로맨틱 튤스커트", "style": "프린세스", "image": "/images/dresses/d12-classic-belline-snow.png", "price": 630000, "shopIds": ["s01", "s04"] }
+]
